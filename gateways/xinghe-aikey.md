@@ -2,7 +2,7 @@
 
 > CN AI API gateway: one key for 69 models across 8 providers, CNY 1:1 top-up, public per-model pricing.
 
-**[Official Website](https://aikey.didichou.site)** · **[Pricing](https://aikey.didichou.site/pricing)**
+**[Official Website](https://key.x-dun.com)** · **[Pricing](https://key.x-dun.com/pricing)**
 
 ---
 
@@ -28,7 +28,7 @@
 | Other providers | ≈ 0.7× (7 折) |
 
 - Top-up is 1:1 CNY (Alipay minimum top-up ¥40 per the site announcement); USDT also supported.
-- Full per-model price list is public and machine-readable: https://aikey.didichou.site/pricing and https://aikey.didichou.site/api/pricing
+- Full per-model price list is public and machine-readable: https://key.x-dun.com/pricing and https://key.x-dun.com/api/pricing
 - New accounts receive a ¥1 trial credit on sign-up.
 
 ## Supported Models | 支持模型
@@ -51,7 +51,7 @@
 
 ## Features | 特色功能
 
-- One API key for all 69 models via a single OpenAI-compatible endpoint (https://aikey.didichou.site/v1)
+- One API key for all 69 models via a single OpenAI-compatible endpoint (https://key.x-dun.com/v1)
 - Public, verifiable pricing: pricing page and unauthenticated pricing JSON
 - Quick-config integrations for common clients (Cherry Studio, CC Switch, DeepChat, AionUI, etc.)
 - ¥1 trial credit on sign-up
