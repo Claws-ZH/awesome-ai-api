@@ -1,4 +1,4 @@
-**合计 191 个中转站** · 🔌 **93 个已确认 `/v1/models` 端点** · 🟢 已验证 125 · 🟡 疑似 4 · 🧰 开源 4 · 🔍 待复核 58
+**合计 192 个中转站** · 🔌 **93 个已确认 `/v1/models` 端点** · 🟢 已验证 125 · 🟡 疑似 4 · 🧰 开源 4 · 🔍 待复核 59
 
 **主流引擎分布：** `new-api` × 40 · `one-api` × 23 · `dify` × 8 · `litellm` × 2 · `portkey` × 2
 
@@ -195,3 +195,4 @@
 | 189 | [AAIFE API](https://apid.aaife.cn) | cn | · | — | — | — | 5.7 | 14117 ms | 🔍 待复核 |
 | 190 | [dofa-world](https://dofa.world) | global | · | — | — | — | 5.6 | 365 ms | 🔍 待复核 |
 | 191 | [Não foi possível entrar · cooia Access Control](https://aigateway.vercel.app) | global | · | — | — | — | 5.6 | 1262 ms | 🔍 待复核 |
+| 192 | [Vergora](https://vergora.ai) | global | · | — | — | card | 0.0 | — | 🔍 待复核 |
