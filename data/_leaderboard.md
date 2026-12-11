@@ -1,6 +1,6 @@
-**Total: 191 gateways** · 🔌 **93 with confirmed `/v1/models` endpoint** · 🟢 125 Verified · 🟡 4 Probable · 🧰 4 OSS · 🔍 58 Needs review
+**Total: 192 gateways** · 🔌 **93 with confirmed `/v1/models` endpoint** · 🟢 125 Verified · 🟡 4 Probable · 🧰 4 OSS · 🔍 59 Needs review
 
-**Top engines detected:** `new-api` × 40 · `one-api` × 23 · `dify` × 8 · `litellm` × 2 · `portkey` × 2
+**Top engines detected:** `new-api` × 41 · `one-api` × 23 · `dify` × 8 · `litellm` × 2 · `portkey` × 2
 
 | # | Gateway | Region | API | Models | Engine | Payment | Score | Latency | Tier |
 |---|---------|--------|-----|--------|--------|---------|-------|---------|------|
@@ -195,3 +195,5 @@
 | 189 | [AAIFE API](https://apid.aaife.cn) | cn | · | — | — | — | 5.7 | 14117 ms | 🔍 Needs review |
 | 190 | [dofa-world](https://dofa.world) | global | · | — | — | — | 5.6 | 365 ms | 🔍 Needs review |
 | 191 | [Não foi possível entrar · cooia Access Control](https://aigateway.vercel.app) | global | · | — | — | — | 5.6 | 1262 ms | 🔍 Needs review |
+| 192 | [LiteHub API](https://www.litehub.cc) | cn | · | gpt | new-api | wechat | 0.0 | — | 🔍 Needs review |
+

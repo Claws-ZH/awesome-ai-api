@@ -2,7 +2,7 @@
   "$schema": "./gateways.schema.json",
   "updated": "2026-12-11",
   "updated_at": "2026-12-11 00:22 SGT",
-  "total": 191,
+  "total": 192,
   "gateways": [
     {
       "slug": "avian-io",
@@ -6851,6 +6851,42 @@
       "upstream": null,
       "note": null,
       "score": 5.6,
+      "verdict": "needs_review",
+      "last_verified": "2026-12-11"
+    },
+    {
+      "slug": "litehub-api",
+      "name": "LiteHub API",
+      "url": "https://www.litehub.cc",
+      "final_url": "https://www.litehub.cc/",
+      "region": "cn",
+      "payment": [
+        "wechat"
+      ],
+      "models_signaled": [
+        "gpt"
+      ],
+      "real_models_count": 0,
+      "real_models_sample": [],
+      "engine": "new-api",
+      "reachable": true,
+      "http_status": 200,
+      "took_ms": null,
+      "has_api": true,
+      "probe": {
+        "status": 401,
+        "path": "/v1/models",
+        "hint": "401-need-key"
+      },
+      "uptime": {
+        "window_days": null,
+        "samples": null,
+        "uptime_pct": null,
+        "streak_days": null
+      },
+      "upstream": null,
+      "note": "GPT-focused relay since 2026-06; GPT-Pro group at 0.14x, WeChat Pay, min top-up CNY 10, refunds supported, no invoices.",
+      "score": 0,
       "verdict": "needs_review",
       "last_verified": "2026-12-11"
     },
