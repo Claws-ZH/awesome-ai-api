@@ -8,7 +8,7 @@
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
   <a href="./CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
   <!-- STATS:BEGIN -->
-  <img src="https://img.shields.io/badge/Gateways-187-blue" alt="Total">
+  <img src="https://img.shields.io/badge/Gateways-188-blue" alt="Total">
   <img src="https://img.shields.io/badge/API_verified-89-success" alt="API verified">
   <img src="https://img.shields.io/badge/Updated-daily_10:00_SGT-orange" alt="Updated">
   <!-- STATS:END -->
@@ -91,7 +91,7 @@ Auto-generated daily at **10:00 SGT (UTC+8)** from live probes. See [methodology
 <!-- LEADERBOARD:BEGIN -->
 _Last updated: 2026-12-13 00:30 (SGT)_
 
-**Total: 187 gateways** · 🔌 **89 with confirmed `/v1/models` endpoint** · 🟢 121 Verified · 🟡 4 Probable · 🧰 4 OSS · 🔍 58 Needs review
+**Total: 188 gateways** · 🔌 **89 with confirmed `/v1/models` endpoint** · 🟢 121 Verified · 🟡 4 Probable · 🧰 4 OSS · 🔍 58 Needs review
 
 **Top engines detected:** `new-api` × 40 · `one-api` × 23 · `dify` × 8 · `litellm` × 2 · `portkey` × 2
 
@@ -147,8 +147,9 @@ _Last updated: 2026-12-13 00:30 (SGT)_
 | 48 | [new.xjai.cc](https://new.xjai.cc) | global | 🔌 | — | new-api | — | 9.0 | 81 ms | 🟢 Verified |
 | 49 | [api-gptsapi-net](https://api.gptsapi.net) | global | 🔌 | — | — | — | 9.0 | 102 ms | 🟢 Verified |
 | 50 | [api.deerapi.com](https://api.deerapi.com) | global | 🔌 | — | new-api | — | 9.0 | 103 ms | 🟢 Verified |
+| — | [PupAPI](https://pupapi.com) | global | 🔌 | — | — | alipay, usdt | — | — | 🔍 Needs review (operator-submitted) |
 
-> Top 50 shown. See [`data/_leaderboard.md`](data/_leaderboard.md) for the full list of 187 gateways.
+> Top 50 shown. See [`data/_leaderboard.md`](data/_leaderboard.md) for the full list of 188 gateways.
 
 <!-- LEADERBOARD:END -->
 
