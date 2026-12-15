@@ -2,7 +2,7 @@
   "$schema": "./gateways.schema.json",
   "updated": "2026-12-15",
   "updated_at": "2026-12-15 00:53 SGT",
-  "total": 185,
+  "total": 186,
   "gateways": [
     {
       "slug": "buzzai-cc",
@@ -6698,6 +6698,26 @@
       "score": 5.6,
       "verdict": "needs_review",
       "last_verified": "2026-12-15"
+    },
+{
+      "slug": "modelry",
+      "name": "Modelry",
+      "url": "https://tokenaimodels.com",
+      "final_url": "https://tokenaimodels.com",
+      "region": "global",
+      "payment": ["card"],
+      "models_signaled": ["deepseek"],
+      "real_models_count": 3,
+      "real_models_sample": ["deepseek-chat", "deepseek-chat-lite", "deepseek-reasoner"],
+      "engine": null,
+      "reachable": true,
+      "http_status": 200,
+      "took_ms": 2051,
+      "has_api": true,
+      "probe": {"status": 200, "path": "/v1/models", "hint": "openai-models-json"},
+      "upstream": "deepseek",
+      "note": "DeepSeek models via OpenAI-compatible endpoint; prepaid per-token billing; peak/off-peak pricing in pricing.json",
+      "last_verified": "2026-12-13"
     }
   ]
 }
