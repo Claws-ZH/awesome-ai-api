@@ -1,4 +1,4 @@
-**Total: 185 gateways** · 🔌 **89 with confirmed `/v1/models` endpoint** · 🟢 121 Verified · 🟡 4 Probable · 🧰 4 OSS · 🔍 56 Needs review
+**Total: 186 gateways** · 🔌 **89 with confirmed `/v1/models` endpoint** · 🟢 121 Verified · 🟡 4 Probable · 🧰 4 OSS · 🔍 57 Needs review
 
 **Top engines detected:** `new-api` × 40 · `one-api` × 23 · `dify` × 8 · `litellm` × 2 · `portkey` × 2
 
@@ -189,3 +189,4 @@
 | 183 | [AAIFE API](https://apid.aaife.cn) | cn | · | — | — | — | 5.7 | 12190 ms | 🔍 Needs review |
 | 184 | [AI世界 — 7×24 AI 快讯](https://aiclaude.site) | cn | · | — | — | — | 5.6 | 221 ms | 🔍 Needs review |
 | 185 | [Não foi possível entrar · cooia Access Control](https://aigateway.vercel.app) | global | · | — | — | — | 5.6 | 2152 ms | 🔍 Needs review |
+| 186 | [吨吨 DunDunToken](https://dunduntoken.com) | cn | · | **148 models** | — | alipay, wechat, usdt | — | — | 🔍 Needs review |
