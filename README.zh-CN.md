@@ -147,6 +147,7 @@ _Last updated: 2026-12-23 16:20 (SGT)_
 | 48 | [api.nekoapi.com](https://api.nekoapi.com) | global | 🔌 | — | new-api | — | 9.0 | 140 ms | 🟢 已验证 |
 | 49 | [zerocode.sbs](https://zerocode.sbs) | global | 🔌 | — | new-api | — | 9.0 | 190 ms | 🟢 已验证 |
 | 50 | [KKSJ API](https://cnapi.kksj.org) | global | 🔌 | — | new-api | — | 9.0 | 195 ms | 🟢 已验证 |
+| — | [Exiaomeng API](https://api.chixiaotao.cn/) | global | — | gpt, deepseek | — | alipay, wechat, crypto | — | — | — |
 
 > 仅展示 Top 50。完整 187 个榜单见 [`data/_leaderboard.zh.md`](data/_leaderboard.zh.md)。
 
