@@ -147,6 +147,7 @@ _Last updated: 2026-12-23 16:20 (SGT)_
 | 48 | [api.nekoapi.com](https://api.nekoapi.com) | global | 🔌 | — | new-api | — | 9.0 | 140 ms | 🟢 Verified |
 | 49 | [zerocode.sbs](https://zerocode.sbs) | global | 🔌 | — | new-api | — | 9.0 | 190 ms | 🟢 Verified |
 | 50 | [KKSJ API](https://cnapi.kksj.org) | global | 🔌 | — | new-api | — | 9.0 | 195 ms | 🟢 Verified |
+| — | [Exiaomeng API](https://api.chixiaotao.cn/) | global | — | gpt, deepseek | — | alipay, wechat, crypto | — | — | — |
 
 > Top 50 shown. See [`data/_leaderboard.md`](data/_leaderboard.md) for the full list of 187 gateways.
 
