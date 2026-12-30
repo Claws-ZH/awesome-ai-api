@@ -8,8 +8,8 @@
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
   <a href="./CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
   <!-- STATS:BEGIN -->
-  <img src="https://img.shields.io/badge/Gateways-186-blue" alt="Total">
-  <img src="https://img.shields.io/badge/API_verified-88-success" alt="API verified">
+  <img src="https://img.shields.io/badge/Gateways-188-blue" alt="Total">
+  <img src="https://img.shields.io/badge/API_verified-89-success" alt="API verified">
   <img src="https://img.shields.io/badge/Updated-daily_10:00_SGT-orange" alt="Updated">
   <!-- STATS:END -->
 </p>
@@ -89,66 +89,66 @@ Auto-generated daily at **10:00 SGT (UTC+8)** from live probes. See [methodology
 <summary><b>📊 Click to expand the full leaderboard</b></summary>
 
 <!-- LEADERBOARD:BEGIN -->
-_Last updated: 2026-12-29 17:06 (SGT)_
+_Last updated: 2026-12-30 16:59 (SGT)_
 
-**Total: 186 gateways** · 🔌 **88 with confirmed `/v1/models` endpoint** · 🟢 120 Verified · 🟡 4 Probable · 🧰 4 OSS · 🔍 58 Needs review
+**Total: 188 gateways** · 🔌 **89 with confirmed `/v1/models` endpoint** · 🟢 121 Verified · 🟡 4 Probable · 🧰 4 OSS · 🔍 59 Needs review
 
 **Top engines detected:** `new-api` × 41 · `one-api` × 23 · `dify` × 8 · `openrouter` × 2 · `litellm` × 2
 
 | # | Gateway | Region | API | Models | Engine | Payment | Score | Latency | Tier |
 |---|---------|--------|-----|--------|--------|---------|-------|---------|------|
-| 🥇 | [BUZZ](https://buzzai.cc) | global | 🔌 | **51 models** | one-api | alipay | 9.9 | 122 ms | 🟢 Verified |
-| 🥈 | [Featherless](https://featherless.ai) | global | 🔌 | **50 models** | one-api | crypto | 9.9 | 133 ms | 🟢 Verified |
-| 🥉 | [AIHubMix](https://aihubmix.com) | global | 🔌 | **500 models** | one-api | — | 9.9 | 293 ms | 🟢 Verified |
-| 4 | [Avian](https://avian.io) | global | 🔌 | **19 models** | — | crypto | 9.9 | 296 ms | 🟢 Verified |
-| 5 | [云雾 API (YunWu)](https://yunwu.ai) | cn | 🔌 | claude, gpt, gemini | — | wechat | 9.7 | 338 ms | 🟢 Verified |
-| 6 | [开物导航 · ifopen](https://ifopen.ai) | cn | 🔌 | claude, gpt, gemini | — | alipay, wechat, crypto | 9.7 | 386 ms | 🟢 Verified |
-| 7 | [Yunwu API (YUNWU.AI) · AI compute solutions for enterprises](https://api.wlai.vip) | cn | 🔌 | claude, gpt, gemini | — | wechat | 9.7 | 426 ms | 🟢 Verified |
-| 8 | [AnyRouter: one LLM API for 500+ models (official site)](https://anyrouter.dev) | global | 🔌 | claude, gpt, gemini | one-api | crypto | 9.7 | 632 ms | 🟢 Verified |
-| 9 | [呆呆兽中转站｜Claude、Codex、GLM、Kimi 折扣 API](https://www.ddshub.cc) | cn | 🔌 | claude, gpt, anthropic | — | alipay, wechat, card | 9.6 | 916 ms | 🟢 Verified |
-| 10 | [OpenRouter](https://openrouter.ai) | global | 🔌 | claude, gpt, gemini | one-api | — | 9.5 | 195 ms | 🟢 Verified |
-| 11 | [Aiberm](https://aiberm.com) | global | 🔌 | claude, gpt, gemini | one-api | — | 9.5 | 200 ms | 🟢 Verified |
-| 12 | [api.gpt.ge](https://api.gpt.ge) | cn | 🔌 | claude, gpt, gemini | — | — | 9.5 | 260 ms | 🟢 Verified |
-| 13 | [api.v3.cm](https://api.v3.cm) | cn | 🔌 | claude, gpt, gemini | — | — | 9.5 | 268 ms | 🟢 Verified |
-| 14 | [钱多多 API｜OpenAI 兼容的大模型统一接口](https://aigcbest.top) | cn | 🔌 | claude, gpt, gemini | dify | — | 9.5 | 288 ms | 🟢 Verified |
-| 15 | [ePhone AI](https://api.ephone.ai) | cn | 🔌 | claude, gemini, anthropic | — | — | 9.5 | 319 ms | 🟢 Verified |
-| 16 | [api.vveai.com](https://api.vveai.com) | cn | 🔌 | claude, gpt, gemini | — | — | 9.5 | 343 ms | 🟢 Verified |
-| 17 | [api.v36.cm](https://api.v36.cm) | cn | 🔌 | claude, gpt, gemini | — | — | 9.5 | 351 ms | 🟢 Verified |
-| 18 | [Yuegle API](https://api.yuegle.com) | cn | 🔌 | claude, gpt, gemini | — | — | 9.5 | 418 ms | 🟢 Verified |
-| 19 | [TiMi CC](https://timicc.com) | cn | 🔌 | gpt, openai, qwen | — | wechat, card | 9.5 | 508 ms | 🟢 Verified |
-| 20 | [Doro AI](https://doro.lol) | cn | 🔌 | claude, gpt, gemini | new-api | — | 9.5 | 515 ms | 🟢 Verified |
-| 21 | [RightCode](https://www.right.codes) | cn | 🔌 | claude, gemini, openai | — | card | 9.5 | 702 ms | 🟢 Verified |
-| 22 | [AI派 · AI 大模型 API 中转站：Claude、GPT、Gemini 一个令牌全接入](https://api.aipaibox.com) | cn | 🔌 | claude, gpt, gemini | new-api | — | 9.5 | 739 ms | 🟢 Verified |
-| 23 | [TryAllAPI｜一个 API Key 调用 GPT、Claude、Gemini，国内直连](https://apipro.maynor1024.live) | cn | 🔌 | claude, gpt, gemini | — | — | 9.5 | 739 ms | 🟢 Verified |
-| 24 | [XCodeBest](https://xcode.best) | cn | 🔌 | claude, gpt, gemini | new-api | — | 9.5 | 889 ms | 🟢 Verified |
-| 25 | [APIMart](https://apimart.ai) | global | 🔌 | claude, gpt, gemini | one-api | — | 9.5 | 1078 ms | 🟢 Verified |
-| 26 | [jeniya.cn](https://jeniya.cn) | cn | 🔌 | claude, gpt, chatgpt | — | — | 9.5 | 1100 ms | 🟢 Verified |
-| 27 | [便携AI聚合API](https://api.bianxieai.com) | cn | 🔌 | claude, gemini, openai | new-api | — | 9.5 | 1153 ms | 🟢 Verified |
-| 28 | [ClaudeCN](https://claudecn.top) | cn | 🔌 | claude, gpt, gemini | — | — | 9.4 | 208 ms | 🟢 Verified |
-| 29 | [ggwk1.online](https://www.ggwk1.online) | global | 🔌 | claude, gpt, gemini | new-api | — | 9.4 | 261 ms | 🟢 Verified |
-| 30 | [api-featherless-ai](https://api.featherless.ai) | global | 🔌 | **50 models** | — | — | 9.4 | 352 ms | 🟢 Verified |
-| 31 | [OhMyGPT](https://www.ohmygpt.com) | global | 🔌 | gpt, anthropic, openai | one-api | — | 9.4 | 498 ms | 🟢 Verified |
-| 32 | [api-gptgod-work](https://api.gptgod.work) | global | 🔌 | **205 models** | — | — | 9.4 | 585 ms | 🟢 Verified |
-| 33 | [api-holdai-top](https://api.holdai.top) | cn | 🔌 | claude, gemini, openai | — | — | 9.3 | 207 ms | 🟢 Verified |
-| 34 | [api.onechats.top](https://api.onechats.top) | cn | 🔌 | claude, gemini, openai | new-api | — | 9.3 | 251 ms | 🟢 Verified |
-| 35 | [api.soruxgpt.com](https://api.soruxgpt.com) | cn | 🔌 | claude, gemini, openai | new-api | — | 9.3 | 331 ms | 🟢 Verified |
-| 36 | [api-chatfire-cn](https://api.chatfire.cn) | cn | 🔌 | claude, gemini, openai | — | — | 9.3 | 882 ms | 🟢 Verified |
-| 37 | [Neo API (api.oaipro.com)](https://api.oaipro.com) | cn | 🔌 | anthropic, openai | — | — | 9.2 | 400 ms | 🟢 Verified |
-| 38 | [comfly](https://ai.comfly.chat) | global | 🔌 | gpt, openai | — | — | 9.2 | 1252 ms | 🟢 Verified |
-| 39 | [Tokencloud.ai](https://ai.tokencloud.ai) | global | 🔌 | — | — | wechat | 9.2 | 1518 ms | 🟢 Verified |
-| 40 | [DawCode](https://dawclaudecode.com) | cn | 🔌 | claude, gpt, gemini | new-api | — | 9.2 | 3512 ms | 🟢 Verified |
-| 41 | [zen-ai.top](https://zen-ai.top) | cn | 🔌 | openai | — | — | 9.1 | 176 ms | 🟢 Verified |
-| 42 | [go.sbgpt.site](https://go.sbgpt.site) | cn | 🔌 | openai | new-api | — | 9.1 | 192 ms | 🟢 Verified |
-| 43 | [ai-yyds.com](https://ai-yyds.com) | cn | 🔌 | openai | one-api | — | 9.1 | 272 ms | 🟢 Verified |
-| 44 | [钱多多 API (api.ifopen.ai)](https://api.ifopen.ai) | cn | 🔌 | openai | new-api | — | 9.1 | 285 ms | 🟢 Verified |
-| 45 | [api.ai-yyds.com](https://api.ai-yyds.com) | cn | 🔌 | openai | one-api | — | 9.1 | 324 ms | 🟢 Verified |
-| 46 | [钱多多 API (35.aigcbest.top)](https://35.aigcbest.top) | cn | 🔌 | openai | new-api | — | 9.1 | 396 ms | 🟢 Verified |
-| 47 | [GPTNB ONEAPI](https://oneapi.gptnb.ai) | cn | 🔌 | gpt | — | — | 9.1 | 404 ms | 🟢 Verified |
-| 48 | [钱多多 API (api.aigcbest.top)](https://api.aigcbest.top) | cn | 🔌 | openai | new-api | — | 9.1 | 578 ms | 🟢 Verified |
-| 49 | [new.yunai.link](https://new.yunai.link) | global | 🔌 | — | new-api | — | 9.0 | 159 ms | 🟢 Verified |
-| 50 | [Ai实验室](https://www.openai-labs.com) | cn | 🔌 | — | — | — | 9.0 | 195 ms | 🟢 Verified |
+| 🥇 | [Featherless](https://featherless.ai) | global | 🔌 | **50 models** | one-api | crypto | 9.9 | 114 ms | 🟢 Verified |
+| 🥈 | [BUZZ](https://buzzai.cc) | global | 🔌 | **51 models** | one-api | alipay | 9.9 | 130 ms | 🟢 Verified |
+| 🥉 | [AIHubMix](https://aihubmix.com) | global | 🔌 | **500 models** | one-api | — | 9.9 | 291 ms | 🟢 Verified |
+| 4 | [Avian](https://avian.io) | global | 🔌 | **19 models** | — | crypto | 9.9 | 543 ms | 🟢 Verified |
+| 5 | [云雾 API (YunWu)](https://yunwu.ai) | cn | 🔌 | claude, gpt, gemini | — | wechat | 9.7 | 66 ms | 🟢 Verified |
+| 6 | [Yunwu API (YUNWU.AI) · AI compute solutions for enterprises](https://api.wlai.vip) | cn | 🔌 | claude, gpt, gemini | — | wechat | 9.7 | 265 ms | 🟢 Verified |
+| 7 | [开物导航 · ifopen](https://ifopen.ai) | cn | 🔌 | claude, gpt, gemini | — | alipay, wechat, crypto | 9.7 | 362 ms | 🟢 Verified |
+| 8 | [呆呆兽中转站｜Claude、Codex、GLM、Kimi 折扣 API](https://www.ddshub.cc) | cn | 🔌 | claude, gpt, anthropic | — | alipay, wechat, card | 9.6 | 788 ms | 🟢 Verified |
+| 9 | [Aiberm](https://aiberm.com) | global | 🔌 | claude, gpt, gemini | one-api | — | 9.5 | 78 ms | 🟢 Verified |
+| 10 | [OpenRouter](https://openrouter.ai) | global | 🔌 | claude, gpt, gemini | one-api | — | 9.5 | 149 ms | 🟢 Verified |
+| 11 | [ePhone AI](https://api.ephone.ai) | cn | 🔌 | claude, gemini, anthropic | — | — | 9.5 | 180 ms | 🟢 Verified |
+| 12 | [TiMi CC](https://timicc.com) | cn | 🔌 | gpt, openai, qwen | — | wechat, card | 9.5 | 220 ms | 🟢 Verified |
+| 13 | [TryAllAPI｜一个 API Key 调用 GPT、Claude、Gemini，国内直连](https://apipro.maynor1024.live) | cn | 🔌 | claude, gpt, gemini | — | — | 9.5 | 220 ms | 🟢 Verified |
+| 14 | [Doro AI](https://doro.lol) | cn | 🔌 | claude, gpt, gemini | new-api | — | 9.5 | 256 ms | 🟢 Verified |
+| 15 | [api.vveai.com](https://api.vveai.com) | cn | 🔌 | claude, gpt, gemini | — | — | 9.5 | 294 ms | 🟢 Verified |
+| 16 | [api.v36.cm](https://api.v36.cm) | cn | 🔌 | claude, gpt, gemini | — | — | 9.5 | 308 ms | 🟢 Verified |
+| 17 | [api.v3.cm](https://api.v3.cm) | cn | 🔌 | claude, gpt, gemini | — | — | 9.5 | 355 ms | 🟢 Verified |
+| 18 | [钱多多 API｜OpenAI 兼容的大模型统一接口](https://aigcbest.top) | cn | 🔌 | claude, gpt, gemini | dify | — | 9.5 | 377 ms | 🟢 Verified |
+| 19 | [api.gpt.ge](https://api.gpt.ge) | cn | 🔌 | claude, gpt, gemini | — | — | 9.5 | 402 ms | 🟢 Verified |
+| 20 | [AI派 · AI 大模型 API 中转站：Claude、GPT、Gemini 一个令牌全接入](https://api.aipaibox.com) | cn | 🔌 | claude, gpt, gemini | new-api | — | 9.5 | 441 ms | 🟢 Verified |
+| 21 | [Yuegle API](https://api.yuegle.com) | cn | 🔌 | claude, gpt, gemini | — | — | 9.5 | 500 ms | 🟢 Verified |
+| 22 | [AnyRouter: one LLM API for 500+ models (official site)](https://anyrouter.dev) | global | 🔌 | claude, anthropic, openai | one-api | crypto | 9.5 | 574 ms | 🟢 Verified |
+| 23 | [RightCode](https://www.right.codes) | cn | 🔌 | claude, gemini, openai | — | card | 9.5 | 600 ms | 🟢 Verified |
+| 24 | [XCodeBest](https://xcode.best) | cn | 🔌 | claude, gpt, gemini | new-api | — | 9.5 | 657 ms | 🟢 Verified |
+| 25 | [APIMart](https://apimart.ai) | global | 🔌 | claude, gpt, gemini | one-api | — | 9.5 | 799 ms | 🟢 Verified |
+| 26 | [jeniya.cn](https://jeniya.cn) | cn | 🔌 | claude, gpt, chatgpt | — | — | 9.5 | 827 ms | 🟢 Verified |
+| 27 | [便携AI聚合API](https://api.bianxieai.com) | cn | 🔌 | claude, gemini, openai | new-api | — | 9.5 | 1244 ms | 🟢 Verified |
+| 28 | [DawCode](https://dawclaudecode.com) | cn | 🔌 | claude, gpt, gemini | new-api | — | 9.5 | 1509 ms | 🟢 Verified |
+| 29 | [api-featherless-ai](https://api.featherless.ai) | global | 🔌 | **50 models** | — | — | 9.4 | 74 ms | 🟢 Verified |
+| 30 | [OhMyGPT](https://www.ohmygpt.com) | global | 🔌 | gpt, anthropic, openai | one-api | — | 9.4 | 178 ms | 🟢 Verified |
+| 31 | [ClaudeCN](https://claudecn.top) | cn | 🔌 | claude, gpt, gemini | — | — | 9.4 | 330 ms | 🟢 Verified |
+| 32 | [api-gptgod-work](https://api.gptgod.work) | global | 🔌 | **205 models** | — | — | 9.4 | 500 ms | 🟢 Verified |
+| 33 | [ggwk1.online](https://www.ggwk1.online) | global | 🔌 | claude, gpt, gemini | new-api | — | 9.4 | 542 ms | 🟢 Verified |
+| 34 | [api.soruxgpt.com](https://api.soruxgpt.com) | cn | 🔌 | claude, gemini, openai | new-api | — | 9.3 | 186 ms | 🟢 Verified |
+| 35 | [api-holdai-top](https://api.holdai.top) | cn | 🔌 | claude, gemini, openai | — | — | 9.3 | 210 ms | 🟢 Verified |
+| 36 | [api.onechats.top](https://api.onechats.top) | cn | 🔌 | claude, gemini, openai | new-api | — | 9.3 | 286 ms | 🟢 Verified |
+| 37 | [api-chatfire-cn](https://api.chatfire.cn) | cn | 🔌 | claude, gemini, openai | — | — | 9.3 | 925 ms | 🟢 Verified |
+| 38 | [Neo API (api.oaipro.com)](https://api.oaipro.com) | cn | 🔌 | anthropic, openai | — | — | 9.2 | 230 ms | 🟢 Verified |
+| 39 | [comfly](https://ai.comfly.chat) | global | 🔌 | gpt, openai | — | — | 9.2 | 927 ms | 🟢 Verified |
+| 40 | [Tokencloud.ai](https://ai.tokencloud.ai) | global | 🔌 | — | — | wechat | 9.2 | 1322 ms | 🟢 Verified |
+| 41 | [go.sbgpt.site](https://go.sbgpt.site) | cn | 🔌 | openai | new-api | — | 9.1 | 138 ms | 🟢 Verified |
+| 42 | [ai-yyds.com](https://ai-yyds.com) | cn | 🔌 | openai | one-api | — | 9.1 | 142 ms | 🟢 Verified |
+| 43 | [api.ai-yyds.com](https://api.ai-yyds.com) | cn | 🔌 | openai | one-api | — | 9.1 | 152 ms | 🟢 Verified |
+| 44 | [GPTNB ONEAPI](https://oneapi.gptnb.ai) | cn | 🔌 | gpt | — | — | 9.1 | 251 ms | 🟢 Verified |
+| 45 | [zen-ai.top](https://zen-ai.top) | cn | 🔌 | openai | — | — | 9.1 | 294 ms | 🟢 Verified |
+| 46 | [钱多多 API (api.ifopen.ai)](https://api.ifopen.ai) | cn | 🔌 | openai | new-api | — | 9.1 | 342 ms | 🟢 Verified |
+| 47 | [钱多多 API (api.aigcbest.top)](https://api.aigcbest.top) | cn | 🔌 | openai | new-api | — | 9.1 | 595 ms | 🟢 Verified |
+| 48 | [钱多多 API (35.aigcbest.top)](https://35.aigcbest.top) | cn | 🔌 | openai | new-api | — | 9.1 | 660 ms | 🟢 Verified |
+| 49 | [欢迎访问无限API](https://infai.cc) | cn | 🔌 | — | — | — | 9.0 | 78 ms | 🟢 Verified |
+| 50 | [LaoZhang API](https://api.laozhang.ai) | global | 🔌 | — | — | — | 9.0 | 94 ms | 🟢 Verified |
 
-> Top 50 shown. See [`data/_leaderboard.md`](data/_leaderboard.md) for the full list of 186 gateways.
+> Top 50 shown. See [`data/_leaderboard.md`](data/_leaderboard.md) for the full list of 188 gateways.
 
 <!-- LEADERBOARD:END -->
 
