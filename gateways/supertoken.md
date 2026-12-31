@@ -2,7 +2,7 @@
 
 > Prepaid AI API marketplace for Indonesian & global developers offering 50+ models through OpenAI- and Anthropic-compatible endpoints, including free-tier models.
 
-**[Official Website](https://std.ai.id)** · **[API Endpoint](https://std.ai.id/v1)**
+**[Official Website](https://supertoken.id)** · **[API Endpoint](https://api.supertoken.id/v1)**
 
 ---
 
@@ -20,7 +20,7 @@
 ## Pricing | 定价
 
 - **Free Tier**: Includes free programmatic models such as `st/deepseek-v4.1-flash-free` and `st/MiniMaxAI/MiniMax-M2.7:FREE` with no credit card required.
-- **Prepaid Pay-As-You-Go**: One-time top-up with no recurring subscription required. Check live pricing at [std.ai.id](https://std.ai.id).
+- **Prepaid Pay-As-You-Go**: One-time top-up with no recurring subscription required. Check live pricing at [supertoken.id](https://supertoken.id).
 
 ## Supported Models | 支持模型
 
@@ -33,6 +33,6 @@
 
 ## Features | 特色功能
 
-- Unified OpenAI- and Anthropic-compatible `https://std.ai.id/v1` endpoint
+- Unified OpenAI- and Anthropic-compatible `https://api.supertoken.id/v1` endpoint
 - Free-tier models available out of the box
 - One-time prepaid IDR / USDT top-up tailored for Indonesian developers
