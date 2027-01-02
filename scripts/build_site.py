@@ -18,6 +18,7 @@ import shutil
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from urllib.parse import urljoin
 from xml.sax.saxutils import escape
 
 SGT = timezone(timedelta(hours=8))
@@ -343,7 +344,7 @@ def build_gateway_pages():
 <p>{escape(models_str)}</p>
 
 <h2>How we verify {escape(name)}</h2>
-<p>Every 24 hours we probe <code>{escape(url)}/v1/models</code> and <code>/api/v1/models</code>, measure latency, fingerprint the underlying OSS engine, and compute a 30-day rolling uptime from daily snapshots. See the <a href="/awesome-ai-api/reviews/methodology.md">methodology</a> for the full scoring formula.</p>
+<p>Every 24 hours we probe <code>{escape(urljoin(url, '/v1/models'))}</code> and <code>/api/v1/models</code>, measure latency, fingerprint the underlying OSS engine, and compute a 30-day rolling uptime from daily snapshots. See the <a href="/awesome-ai-api/reviews/methodology.md">methodology</a> for the full scoring formula.</p>
 
 <h2>Is {escape(name)} safe to use?</h2>
 <p>This page measures <b>reachability</b>, not <b>solvency</b>. A gateway can be online and still lose your deposit. Always start with a small top-up, verify Claude-Code / OpenAI-SDK compatibility, and keep an eye on the <a href="/awesome-ai-api/#blacklist">community blacklist</a>.</p>
